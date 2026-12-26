@@ -1,0 +1,6 @@
+---
+import { cities } from '../data/site';
+---
+<section id="qytetet"><div class="wrap t"><p>Zgjidh qytetin ku dëshiron të mësosh.</p><div class="cities" id="cities">
+  {cities.map((c, i) => <a href="#regjistrimi" data-city={c}>{c}{i < cities.length - 1 && ','}</a>)}
+</div></div></section>

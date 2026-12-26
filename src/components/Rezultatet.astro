@@ -1,0 +1,18 @@
+---
+import { results } from '../data/site';
+
+const percent = (part: number, whole: number) => ((part / whole) * 100).toFixed(1).replace('.', ',');
+---
+<section id="rezultatet"><div class="wrap">
+  <div class="rec t"><div><span class="pen">Rekord i ri!</span><b id="n">165</b></div><h2>nxënës të RINAS u pranuan në vitin 2026. Çdo qelizë është njëri prej tyre.</h2></div>
+  <div class="rows" id="rows">
+    {results.map(({ name, accepted, total }) => (
+      <div class="row">
+        <div class="t"><h3>{accepted} në {name}</h3>{total && <p>{percent(accepted, total)}% e {total} të pranuarve</p>}</div>
+        <div class="unit" style={`--d:${Math.ceil(accepted / 34)};--m:${Math.ceil(accepted / 17)}`}></div>
+      </div>
+    ))}
+  </div>
+  <p class="src t">Burimi: <a href="https://www.facebook.com/photo/?fbid=1608602544631418">përmbledhja e RINAS për vitin 2026</a>.</p>
+  <div class="years t"><div><strong>8 të pranuar, 2019</strong><p>Nxënës nga kurset falas në Mitrovicë, në Mjekësi. <a href="https://jepize.com/kurs-falas-ne-kimi-e-biologji-per-nxenesit-mitrovicas/">Jepize</a></p></div><div><strong>35 të pranuar, 2021</strong><p>Maturantë nga Mitrovica, në Fakultetin e Mjekësisë. <a href="https://mitropol.net/rinasi-i-rekordeve-35-maturante-mitrovicas-pranohen-ne-fakultetin-e-mjekesise/">Mitropol</a></p></div><div><strong>165 të pranuar, 2026</strong><p>Në pesë drejtime, me qendra në gjashtë qytete.</p></div></div>
+</div></section>

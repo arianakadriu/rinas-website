@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import Kurset from '../components/Kurset.astro';
+import Metoda from '../components/Metoda.astro';
+import Rezultatet from '../components/Rezultatet.astro';
+import Qytetet from '../components/Qytetet.astro';
+import Regjistrimi from '../components/Regjistrimi.astro';
+import Footer from '../components/Footer.astro';
+---
+<Base
+  title="RINAS, kurse në kimi dhe biologji"
+  description="Kurse në kimi dhe biologji për provimin pranues në Fakultetin e Mjekësisë, në gjashtë qytete të Kosovës."
+>
+  <Header />
+  <canvas id="c" aria-hidden="true"></canvas>
+  <main>
+    <Hero />
+    <Kurset />
+    <Metoda />
+    <Rezultatet />
+    <Qytetet />
+    <Regjistrimi />
+  </main>
+  <Footer />
+</Base>
+
+<script>
+  import '../scripts/main.js';
+</script>

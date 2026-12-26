@@ -1,0 +1,11 @@
+---
+import { cities, contact } from '../data/site';
+---
+<section id="regjistrimi"><div class="wrap reg t">
+  <div><h2>Nëse synon Mjekësinë, fillo këtu</h2>
+  <form id="f"><div><label for="emri">Emri dhe mbiemri</label><input type="text" id="emri" name="name" autocomplete="name"></div>
+  <div><label for="qyteti">Qyteti</label><select id="qyteti">{cities.map((c) => <option>{c}</option>)}</select></div>
+  <fieldset><legend>Kursi</legend><label><input type="radio" name="k" id="k1" value="kimisë dhe biologjisë" checked><span>Të dyja</span></label><label><input type="radio" name="k" id="k2" value="kimisë"><span>Kimi</span></label><label><input type="radio" name="k" id="k3" value="biologjisë"><span>Biologji</span></label></fieldset></form></div>
+  <div><strong>Mesazhi yt për RINAS</strong><p class="bub" id="bubble"></p><a class="btn" id="wa" href={contact.whatsapp} target="_blank" rel="noopener">Hap në WhatsApp</a><p class="small">Mesazhi niset vetëm kur ti shtyp Dërgo në WhatsApp.</p>
+  <dl><div><dt>Telefon dhe Viber</dt><dd><a href={`tel:${contact.phone}`} target="_blank" rel="noopener">{contact.phoneLabel}</a></dd></div><div><dt>Email</dt><dd><a href={`mailto:${contact.email}`} target="_blank" rel="noopener">{contact.email}</a></dd></div><div><dt>Adresa</dt><dd>{contact.address}</dd></div></dl></div>
+</div></section>

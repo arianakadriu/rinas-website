@@ -1,0 +1,9 @@
+---
+import { cities } from '../data/site';
+---
+<section id="fillimi"><div class="wrap">
+  <div class="slot" data-shape="0"></div>
+  <h1 class="t">Nga atomi<br>te anatomia</h1>
+  <div class="intro t"><p>Kurse në kimi dhe biologji për provimin pranues në Fakultetin e Mjekësisë.</p>
+  <form class="pick" id="pick"><label for="q0"><span>Qyteti</span><select id="q0" aria-label="Qyteti">{cities.map((c) => <option>{c}</option>)}</select></label><button class="btn">Regjistrohu</button></form></div>
+</div></section>
